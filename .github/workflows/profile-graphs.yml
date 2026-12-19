@@ -1,0 +1,48 @@
+# Ruta en el repo: .github/workflows/profile-graphs.yml
+# Genera la serpiente y el calendario 3D a partir de las contribuciones del propietario del repo (github.repository_owner)
+# y los publica en la rama "output" (no en master, para no chocar con tus pushes).
+# DEPENDENCY: para que cuenten los repos privados de evolutioce, activa
+#             "Private contributions" en Contribution settings del perfil.
+name: Gráficos de contribuciones
+
+on:
+  schedule:
+    - cron: "41 5 * * *"   # diario, 05:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphs
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Serpiente (versión clara y oscura) -> dist/
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      # Calendario 3D -> profile-3d-contrib/
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Juntar las imágenes en dist/
+        run: cp profile-3d-contrib/*.svg dist/
+
+      # Publica dist/ en la rama output (se sobrescribe en cada ejecución)
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

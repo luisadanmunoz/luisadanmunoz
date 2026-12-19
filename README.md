@@ -1,6 +1,6 @@
 <!-- Repo: github.com/luisadanmunoz/luisadanmunoz  (README de perfil) -->
 
-## 👋 Sobre mí.
+## 👋 Sobre mí
 
 [![Azure Solutions Architect Expert](https://img.shields.io/badge/Azure_Solutions_Architect-Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/credentials/certifications/azure-solutions-architect/)
 [![Blog](https://img.shields.io/badge/Blog-luisadanmunoz.es-50C8E8?style=for-the-badge&logo=jekyll&logoColor=white)](https://luisadanmunoz.es)
@@ -8,16 +8,16 @@
 
 > *Llevo las ideas de la pizarra a producción en Azure.*
 
-Soy **Consultor y Arquitecto Cloud en Azure** en **[Evolutio](https://www.evolutio.com)**, con base en **España**. Llevo más de 20 años en tecnología, redes Cisco, administración de sistemas y, desde 2019, cloud, y hoy diseño, despliego y audito plataformas en el ecosistema Microsoft para clientes enterprise y de sectores regulados: **Landing Zones**, gobierno, migraciones y automatización con **Terraform**. También diseño **agentes y soluciones de IA** sobre **Microsoft Foundry**.
+Soy **Consultor y Arquitecto Cloud en Azure** en **[Evolutio](https://www.evolutio.com)**, con base en **España**. Llevo más de 20 años en tecnología, redes Cisco, administración de sistemas y, desde 2019, cloud, y hoy diseño, despliego y audito plataformas en el ecosistema Microsoft para clientes enterprise y de sectores regulados: **Landing Zones**, gobierno, migraciones y automatización con **Terraform** y **Bicep**. También diseño **agentes y soluciones de IA** sobre **Microsoft Foundry**.
 
 En qué ando:
 
 - 🛡️ **Auditoría continua de tenants Azure desde GitHub Actions**: Prowler, PSRule, Resource Graph y Maester contra CIS, WAF y MCSB, con **remediación como código**, una PR por recurso y rollback → [lo cuento aquí](https://luisadanmunoz.es/posts/azure_tenant_audit_github_actions/)
-- 🏗️ **[AzureTerraformModules](https://github.com/luisadanmunoz/AzureTerraformModules)** – módulos Terraform reutilizables para Azure, multi-entorno y seguros por defecto
+- 🏗️ Infraestructura como código para Azure con **Terraform** y **Bicep**: **[AzureTerraformModules](https://github.com/luisadanmunoz/AzureTerraformModules)** – módulos reutilizables, multi-entorno y seguros por defecto
 - 🔍 Assessments y auditorías alineados con **Well-Architected Framework** y **Cloud Adoption Framework**
-- 🤖 Agentes de IA con **Microsoft Foundry** y en **Azure DevOps** con [ado-aw](https://luisadanmunoz.es/posts/ado_aw_azure_devops/)
-- ✍️ Escribo sobre Azure, IaC e IA en **[luisadanmunoz.es](https://luisadanmunoz.es)**
-- 📚 Preparando **AI-103** (Azure AI Apps and Agents Developer Associate)
+- 🤖 Agentes y soluciones de IA con **Microsoft Foundry**, remediación automatizada con **Azure Automation** y agentes en **Azure DevOps** con [ado-aw](https://luisadanmunoz.es/posts/ado_aw_azure_devops/)
+- ✍️ Escribo sobre Azure, IaC e IA en **[luisadanmunoz.es](https://luisadanmunoz.es)** y en **[Cloud and AI Platforms](https://engage.cloud.microsoft/main/org/evolutio.com/groups/eyJfdHlwZSI6Ikdyb3VwIiwiaWQiOiI4MDgzNTc2NDIyNSJ9/all)**
+- 📚 Preparando **DP-800**
 
 ---
 
@@ -64,9 +64,23 @@ En qué ando:
 
 ---
 
+## 📈 Actividad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisadanmunoz/luisadanmunoz/output/profile-night-green.svg" />
+  <img alt="Calendario de contribuciones en 3D" src="https://raw.githubusercontent.com/luisadanmunoz/luisadanmunoz/output/profile-green-animate.svg" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisadanmunoz/luisadanmunoz/output/github-snake-dark.svg" />
+  <img alt="Serpiente comiéndose el calendario de contribuciones" src="https://raw.githubusercontent.com/luisadanmunoz/luisadanmunoz/output/github-snake.svg" />
+</picture>
+
+---
+
 ## 🏅 Certificaciones
 
-**Microsoft Certified: Azure Solutions Architect Expert** — renovada en agosto de 2026, válida hasta enero de 2028. En preparación: **AI-103**.
+**Microsoft Certified: Azure Solutions Architect Expert** — renovada en agosto de 2026, válida hasta enero de 2028. En preparación: **DP-800**.
 
 ![AZ-305](https://img.shields.io/badge/AZ--305-Solutions_Architect-0078D4?style=flat-square&logo=microsoft)
 ![AZ-104](https://img.shields.io/badge/AZ--104-Administrator-0078D4?style=flat-square&logo=microsoft)
@@ -78,9 +92,9 @@ En qué ando:
 ![SC-300](https://img.shields.io/badge/SC--300-Identity-0078D4?style=flat-square&logo=microsoft)
 ![SC-200](https://img.shields.io/badge/SC--200-SecOps-0078D4?style=flat-square&logo=microsoft)
 ![AZ-900](https://img.shields.io/badge/AZ--900%20·%20SC--900%20·%20AI--900-Fundamentals-5E5E5E?style=flat-square&logo=microsoft)
-![AI-103](https://img.shields.io/badge/AI--103-En_preparación-9B59B6?style=flat-square&logo=microsoft)
+![DP-800](https://img.shields.io/badge/DP--800-En_preparación-9B59B6?style=flat-square&logo=microsoft)
 
-> Todas las credenciales: **[Microsoft Learn](https://learn.microsoft.com/users/)** <!-- TODO: pon aquí tu enlace de transcript público -->
+> Todas las credenciales: **[Microsoft Learn](https://learn.microsoft.com/es-es/users/luisadanmunoz/transcript/vy8p1t6gnl2qo9e?source=docs)**
 
 ---
 
