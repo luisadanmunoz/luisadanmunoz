@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://luisadanmunoz.es"><img src="https://img.shields.io/badge/luisadanmunoz.es-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog"/></a> <a href="https://www.linkedin.com/in/luis-adan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://luisadanmunoz.es/assets/cv/CV-Luis-Adan-Munoz.pdf"><img src="https://img.shields.io/badge/CV-PDF-B71C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a> <a href="https://luisadanmunoz.es/feed.xml"><img src="https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"/></a> <a href="https://github.com/luisadanmunoz"><img src="https://img.shields.io/github/followers/luisadanmunoz?label=Follow&style=for-the-badge&logo=github&color=181717" alt="Followers"/></a>
+  <a href="https://luisadanmunoz.es"><img src="https://img.shields.io/badge/luisadanmunoz.es-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog"/></a> <a href="https://www.linkedin.com/in/luis-adan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://luisadanmunoz.es/assets/cv/CV-Luis-Adan-Munoz.pdf"><img src="https://img.shields.io/badge/CV-PDF-B71C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a> <a href="https://luisadanmunoz.es/feed.xml"><img src="https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"/></a> <a href="https://github.com/luisadanmunoz"><img src="https://img.shields.io/badge/Seguir_en_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Seguir en GitHub"/></a>
 </p>
 
 ---
@@ -24,14 +24,6 @@
     <td width="62%" valign="top">
 
 Soy **Consultor Cloud en Azure** en **[Evolutio](https://www.evolutio.com)**, con base en **España**. Llevo más de 20 años en tecnología: redes Cisco, administración de sistemas y, desde 2019, cloud. Hoy diseño, despliego y audito plataformas en el ecosistema Microsoft para clientes enterprise y de sectores regulados: **Landing Zones**, gobierno, migraciones y automatización con **Terraform** y **Bicep**. También diseño **agentes y soluciones de IA** sobre **Microsoft Foundry**.
-
-**En qué ando:**
-
-- 🛡️ **Auditoría continua de tenants Azure desde GitHub Actions**: Prowler, PSRule, Resource Graph y Maester contra CIS, WAF y MCSB, con **remediación como código**, una PR por recurso y rollback → [lo cuento aquí](https://luisadanmunoz.es/posts/azure_tenant_audit_github_actions/)
-- 🏗️ Infraestructura como código con **Terraform** y **Bicep**: **[AzureTerraformModules](https://github.com/luisadanmunoz/AzureTerraformModules)**, módulos reutilizables, multi-entorno y seguros por defecto
-- 🔍 Assessments y auditorías alineados con **Well-Architected Framework** y **Cloud Adoption Framework**
-- 🤖 Agentes y soluciones de IA con **Microsoft Foundry**, remediación automatizada con **Azure Automation** y agentes en **Azure DevOps** con [ado-aw](https://luisadanmunoz.es/posts/ado_aw_azure_devops/)
-- ✍️ Escribo en **[luisadanmunoz.es](https://luisadanmunoz.es)** y en **[Cloud and AI Platforms](https://engage.cloud.microsoft/main/org/evolutio.com/groups/eyJfdHlwZSI6Ikdyb3VwIiwiaWQiOiI4MDgzNTc2NDIyNSJ9/all)**
 
 </td>
     <td width="38%" valign="top">
@@ -53,6 +45,49 @@ Soy **Consultor Cloud en Azure** en **[Evolutio](https://www.evolutio.com)**, co
 
 ---
 
+## 🛠️ Qué hago
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🛡️ Auditoría y seguridad
+Auditoría continua de tenants Azure desde **GitHub Actions**: Prowler, PSRule, Resource Graph y Maester contra **CIS, WAF y MCSB**, con **remediación como código**, una PR por recurso y rollback.
+
+<sub>→ <a href="https://luisadanmunoz.es/posts/azure_tenant_audit_github_actions/">Cómo lo monté</a></sub>
+
+</td>
+    <td width="50%" valign="top">
+
+### 🏗️ Infraestructura como código
+Landing Zones, gobierno y migraciones con **Terraform** y **Bicep**: módulos reutilizables, multi-entorno y seguros por defecto.
+
+<sub>→ <a href="https://github.com/luisadanmunoz/AzureTerraformModules">AzureTerraformModules</a></sub>
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🔍 Assessments
+Assessments y auditorías alineados con el **Well-Architected Framework** y el **Cloud Adoption Framework**, con informe priorizado.
+
+</td>
+    <td width="50%" valign="top">
+
+### 🤖 IA en Microsoft
+Agentes y soluciones de IA con **Microsoft Foundry**, remediación automatizada con **Azure Automation** y agentes en **Azure DevOps**.
+
+<sub>→ <a href="https://luisadanmunoz.es/posts/ado_aw_azure_devops/">Agentes con ado-aw</a></sub>
+
+</td>
+  </tr>
+</table>
+
+<p align="center"><sub>✍️ Escribo sobre todo esto en <a href="https://luisadanmunoz.es"><b>luisadanmunoz.es</b></a> y en <a href="https://engage.cloud.microsoft/main/org/evolutio.com/groups/eyJfdHlwZSI6Ikdyb3VwIiwiaWQiOiI4MDgzNTc2NDIyNSJ9/all"><b>Cloud and AI Platforms</b></a></sub></p>
+
+---
+
 ## 🧰 Stack
 
 <p align="center">
@@ -63,25 +98,25 @@ Soy **Consultor Cloud en Azure** en **[Evolutio](https://www.evolutio.com)**, co
   <tr>
     <td><b>☁️ Cloud y gobierno</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/> <img src="https://img.shields.io/badge/Landing_Zones-CAF-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Landing Zones"/> <img src="https://img.shields.io/badge/Well--Architected-Framework-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Well-Architected"/> <img src="https://img.shields.io/badge/Azure_Policy-Policy_as_Code-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Policy"/> <img src="https://img.shields.io/badge/Hub_%26_Spoke-Networking-00B4D8?style=flat-square&logo=cisco&logoColor=white" alt="Hub & Spoke"/> <img src="https://img.shields.io/badge/FinOps-Cost_Optimization-2E7D32?style=flat-square&logo=cashapp&logoColor=white" alt="FinOps"/>
+      <img src="https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/> <img src="https://img.shields.io/badge/Landing_Zones_%C2%B7_CAF-0089D6?style=flat-square&logo=microsoftazure&logoColor=white" alt="Landing Zones · CAF"/> <img src="https://img.shields.io/badge/Well--Architected-0089D6?style=flat-square&logo=microsoft&logoColor=white" alt="Well-Architected"/> <img src="https://img.shields.io/badge/Azure_Policy-0089D6?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Policy"/> <img src="https://img.shields.io/badge/Hub_%26_Spoke-0089D6?style=flat-square&logo=cisco&logoColor=white" alt="Hub & Spoke"/> <img src="https://img.shields.io/badge/FinOps-0089D6?style=flat-square&logo=cashapp&logoColor=white" alt="FinOps"/>
     </td>
   </tr>
   <tr>
     <td><b>🏗️ IaC y CI/CD</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/> <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Bicep"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/> <img src="https://img.shields.io/badge/Bicep-7B42BC?style=flat-square&logo=microsoftazure&logoColor=white" alt="Bicep"/> <img src="https://img.shields.io/badge/GitHub_Actions-7B42BC?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Azure_DevOps-7B42BC?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
     </td>
   </tr>
   <tr>
     <td><b>🛡️ Seguridad e identidad</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Entra ID"/> <img src="https://img.shields.io/badge/Defender_for_Cloud-00897B?style=flat-square&logo=microsoftazure&logoColor=white" alt="Defender for Cloud"/> <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Sentinel"/> <img src="https://img.shields.io/badge/Prowler-CIS_%C2%B7_WAF-1F2937?style=flat-square&logo=securityscorecard&logoColor=white" alt="Prowler"/>
+      <img src="https://img.shields.io/badge/Microsoft_Entra_ID-00897B?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Entra ID"/> <img src="https://img.shields.io/badge/Defender_for_Cloud-00897B?style=flat-square&logo=microsoftazure&logoColor=white" alt="Defender for Cloud"/> <img src="https://img.shields.io/badge/Microsoft_Sentinel-00897B?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Sentinel"/> <img src="https://img.shields.io/badge/Prowler_%C2%B7_CIS_%C2%B7_WAF-00897B?style=flat-square&logo=securityscorecard&logoColor=white" alt="Prowler · CIS · WAF"/>
     </td>
   </tr>
   <tr>
     <td><b>🤖 IA y automatización</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Microsoft_Foundry-AI-9B59B6?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Foundry"/> <img src="https://img.shields.io/badge/Azure_Automation-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Automation"/> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/Microsoft_Foundry-9B59B6?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Foundry"/> <img src="https://img.shields.io/badge/Azure_Automation-9B59B6?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Automation"/> <img src="https://img.shields.io/badge/PowerShell-9B59B6?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"/> <img src="https://img.shields.io/badge/Python-9B59B6?style=flat-square&logo=python&logoColor=white" alt="Python"/>
     </td>
   </tr>
 </table>
@@ -187,9 +222,9 @@ Soy **Consultor Cloud en Azure** en **[Evolutio](https://www.evolutio.com)**, co
 <p align="center">Hablemos de Landing Zones, migraciones, auditorías de Azure o agentes de IA en Microsoft.</p>
 
 <p align="center">
-  <a href="https://luisadanmunoz.es"><img src="https://img.shields.io/badge/luisadanmunoz.es-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web"/></a> <a href="https://luisadanmunoz.es/sobre-mi/"><img src="https://img.shields.io/badge/Sobre_m%C3%AD-50C8E8?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Sobre mí"/></a> <a href="https://luisadanmunoz.es/assets/cv/CV-Luis-Adan-Munoz.pdf"><img src="https://img.shields.io/badge/CV-PDF-B71C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a> <a href="https://www.linkedin.com/in/luis-adan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://luisadanmunoz.es/feed.xml"><img src="https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"/></a>
+  <a href="https://luisadanmunoz.es"><img src="https://img.shields.io/badge/luisadanmunoz.es-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web"/></a> <a href="https://luisadanmunoz.es/sobre-mi/"><img src="https://img.shields.io/badge/Sobre_m%C3%AD-50C8E8?style=for-the-badge" alt="Sobre mí"/></a> <a href="https://luisadanmunoz.es/assets/cv/CV-Luis-Adan-Munoz.pdf"><img src="https://img.shields.io/badge/CV-PDF-B71C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a> <a href="https://www.linkedin.com/in/luis-adan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://luisadanmunoz.es/feed.xml"><img src="https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"/></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:50C8E8,100:0078D4" width="100%" alt=""/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:50C8E8,100:0078D4&fontColor=ffffff&text=%C2%A1Gracias%20por%20pasarte%21&fontSize=26&fontAlignY=68" width="100%" alt=""/>
 </p>
